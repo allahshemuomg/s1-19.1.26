@@ -1,0 +1,67 @@
+
+
+
+
+
+.navbar{
+    background-color: aqua;
+
+}
+ul {
+    list-style: none;
+}
+
+.menu{
+    display: flex;
+}
+.menu li{
+    position: relative;
+}
+.menu > li >a {
+    display: block;
+    padding: 15px 20px;
+    color: blue;
+    text-decoration: none;
+}
+.menu >li > a:hover{
+    background-color: burlywood;
+    color: red;
+}
+.dropdowm-menu{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: blue;
+    list-style: none;
+    min-width: 180px;
+    display: none;
+}
+.dropdowm-menu li a{
+    padding: 12px 15px;
+    display: block;
+    color: aquamarine;
+
+}
+.dropdowm-menu li a:hover{
+    background-color: cyan;
+}
+/* show dropdown */
+.dropdown:hover .dropdowm-menu{
+    display: block;
+} 
+.dropdowm-menu{
+    position: relative;
+}
+.sub-menu{
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background-color: crimson;
+    min-width: 180px;
+    display: none;
+}
+
+.dropdown-sub:hover .sub-menu{
+    display: block;
+}
+
